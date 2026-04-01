@@ -36,12 +36,6 @@ Official Remotion sources:
 - [calculateMetadata()](https://www.remotion.dev/docs/calculate-metadata)
 - [The fundamentals](https://www.remotion.dev/docs/the-fundamentals)
 
-Local planning sources:
-
-- `/Users/timinator/Desktop/TODO/01-remotion-implementation-plan.md`
-- `/Users/timinator/Desktop/TODO/02-claude-code-build-spec.md`
-- `/Users/timinator/Desktop/TODO/03-video-structure-and-asset-schema.md`
-
 ## MCP Setup
 
 If you want the Remotion docs MCP available immediately in Codex, add it with:
