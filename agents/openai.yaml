@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remotion"
+  short_description: "Build Remotion videos with official docs and a data-driven launch-video workflow"
+  default_prompt: "Use Remotion to scaffold or modify a video project with Root.tsx compositions, Zod schemas, calculateMetadata, and data-driven scene timing."

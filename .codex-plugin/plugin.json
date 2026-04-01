@@ -1,0 +1,36 @@
+{
+  "name": "remotion",
+  "version": "0.1.0",
+  "description": "Build parameterized Remotion videos in Codex using the official Remotion MCP server and a launch-video workflow.",
+  "author": {
+    "name": "Tim Osterhus"
+  },
+  "homepage": "https://www.remotion.dev/",
+  "repository": "https://github.com/tim-osterhus/codex-remotion-plugin",
+  "license": "UNLICENSED",
+  "keywords": [
+    "remotion",
+    "video",
+    "react",
+    "motion-graphics",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Remotion",
+    "shortDescription": "Build Remotion videos with official docs and a data-driven launch-video workflow",
+    "longDescription": "Use Remotion to scaffold and modify parameterized video projects in Codex with Root.tsx compositions, Zod schemas, calculateMetadata, Sequence and Series timing, official documentation retrieval, and a Millrace launch-video reference workflow.",
+    "developerName": "Tim Osterhus",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.remotion.dev/",
+    "defaultPrompt": "Scaffold or modify a Remotion project using Root.tsx compositions, Zod schemas, calculateMetadata, Sequence and Series timing, and data-driven video inputs.",
+    "brandColor": "#0F172A",
+    "screenshots": []
+  }
+}
