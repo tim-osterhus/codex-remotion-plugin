@@ -3,11 +3,13 @@
   "version": "0.1.0",
   "description": "Build parameterized Remotion videos in Codex using the official Remotion MCP server and a launch-video workflow.",
   "author": {
-    "name": "Tim Osterhus"
+    "name": "Tim Osterhus",
+    "email": "tim@millrace.ai",
+    "url": "https://github.com/tim-osterhus"
   },
   "homepage": "https://www.remotion.dev/",
   "repository": "https://github.com/tim-osterhus/codex-remotion-plugin",
-  "license": "UNLICENSED",
+  "license": "Apache-2.0",
   "keywords": [
     "remotion",
     "video",
